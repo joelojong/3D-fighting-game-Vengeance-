@@ -1,0 +1,638 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\MainMenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SCRIPTS\\MainMenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\GuardSpawnController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\GuardSpawnController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\SceneSwitcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SCRIPTS\\SceneSwitcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Enemy\\Scripts\\Enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Scene1\\Enemy\\Scripts\\Enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\GameManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SCRIPTS\\GameManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\HealthSystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SCRIPTS\\HealthSystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\VictorySceneManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SCRIPTS\\VictorySceneManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\Player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Scene1\\Scrips\\Player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\NPC_Cotroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SCRIPTS\\NPC_Cotroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\Health_Bar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SCRIPTS\\Health_Bar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Shaders\\FlickerLight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Shaders\\FlickerLight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\PlayerCombat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SCRIPTS\\PlayerCombat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\HealthDebugController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SCRIPTS\\HealthDebugController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\GameOverSceneManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SCRIPTS\\GameOverSceneManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Buttons\\Button.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Buttons\\Button.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Library\\PackageCache\\com.unity.render-pipelines.universal@8a6413315f5b\\Runtime\\Passes\\AdditionalLightsShadowCasterPass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.render-pipelines.universal@8a6413315f5b\\Runtime\\Passes\\AdditionalLightsShadowCasterPass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\SelfDestroy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Scene1\\Scrips\\SelfDestroy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\SoundManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Scene1\\Scrips\\SoundManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\Bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Scene1\\Scrips\\Bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\Weapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Scene1\\Scrips\\Weapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\WeaponManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Scene1\\Scrips\\WeaponManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Enemy\\Scripts\\Guard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Scene1\\Enemy\\Scripts\\Guard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\GlobalReferences.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Scene1\\Scrips\\GlobalReferences.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Enemy\\Scripts\\GuardHand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Scene1\\Enemy\\Scripts\\GuardHand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Enemy\\Animation\\FSMScripts\\EnemyAttackState.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Scene1\\Enemy\\Animation\\FSMScripts\\EnemyAttackState.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Enemy\\Animation\\FSMScripts\\EnemyChaseState.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Scene1\\Enemy\\Animation\\FSMScripts\\EnemyChaseState.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Enemy\\Animation\\FSMScripts\\EnemyPatrolState.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Scene1\\Enemy\\Animation\\FSMScripts\\EnemyPatrolState.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Enemy\\Animation\\FSMScripts\\EnemyIdleState.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Scene1\\Enemy\\Animation\\FSMScripts\\EnemyIdleState.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\DealDamage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SCRIPTS\\DealDamage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\PC\\Scrips\\PlayerLayeredController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\PC\\Scrips\\PlayerLayeredController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\HUDManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Scene1\\Scrips\\HUDManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\ClickToMove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\InteractionManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Scene1\\Scrips\\InteractionManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\AmmoManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\PlayerMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Scene1\\Scrips\\PlayerMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\MouseMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Scene1\\Scrips\\MouseMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\PC\\Scrips\\PCController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\PC\\Scrips\\PCController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Sounds.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Sounds.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Enemy.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Enemy\\Scripts\\Enemy.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene1\\Enemy\\Scripts\\Enemy.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Enemy\\Scripts\\Enemy.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene1\\Enemy\\Scripts\\Enemy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T22:18:26.207Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SceneSwitcher.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\SceneSwitcher.cs",
+              "RelativeDocumentMoniker": "Assets\\SCRIPTS\\SceneSwitcher.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\SceneSwitcher.cs",
+              "RelativeToolTip": "Assets\\SCRIPTS\\SceneSwitcher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T07:05:05.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VictorySceneManager.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\VictorySceneManager.cs",
+              "RelativeDocumentMoniker": "Assets\\SCRIPTS\\VictorySceneManager.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\VictorySceneManager.cs",
+              "RelativeToolTip": "Assets\\SCRIPTS\\VictorySceneManager.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAADwv14AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T02:12:02.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Health_Bar.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\Health_Bar.cs",
+              "RelativeDocumentMoniker": "Assets\\SCRIPTS\\Health_Bar.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\Health_Bar.cs",
+              "RelativeToolTip": "Assets\\SCRIPTS\\Health_Bar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T22:18:22.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HealthSystem.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\HealthSystem.cs",
+              "RelativeDocumentMoniker": "Assets\\SCRIPTS\\HealthSystem.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\HealthSystem.cs",
+              "RelativeToolTip": "Assets\\SCRIPTS\\HealthSystem.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAFMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T22:18:29.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Player.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\Player.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene1\\Scrips\\Player.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\Player.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene1\\Scrips\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T21:06:53.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GuardSpawnController.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\GuardSpawnController.cs",
+              "RelativeDocumentMoniker": "Assets\\GuardSpawnController.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\GuardSpawnController.cs",
+              "RelativeToolTip": "Assets\\GuardSpawnController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAcwGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T01:16:03.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GameOverSceneManager.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\GameOverSceneManager.cs",
+              "RelativeDocumentMoniker": "Assets\\SCRIPTS\\GameOverSceneManager.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\GameOverSceneManager.cs",
+              "RelativeToolTip": "Assets\\SCRIPTS\\GameOverSceneManager.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T02:12:53.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\SCRIPTS\\GameManager.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\GameManager.cs",
+              "RelativeToolTip": "Assets\\SCRIPTS\\GameManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T02:14:01.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainMenu.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\MainMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\SCRIPTS\\MainMenu.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\MainMenu.cs",
+              "RelativeToolTip": "Assets\\SCRIPTS\\MainMenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T01:59:37.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FlickerLight.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Shaders\\FlickerLight.cs",
+              "RelativeDocumentMoniker": "Assets\\Shaders\\FlickerLight.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Shaders\\FlickerLight.cs",
+              "RelativeToolTip": "Assets\\Shaders\\FlickerLight.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAgwDYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T21:24:36.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PlayerCombat.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\PlayerCombat.cs",
+              "RelativeDocumentMoniker": "Assets\\SCRIPTS\\PlayerCombat.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\PlayerCombat.cs",
+              "RelativeToolTip": "Assets\\SCRIPTS\\PlayerCombat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T18:09:50.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HealthDebugController.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\HealthDebugController.cs",
+              "RelativeDocumentMoniker": "Assets\\SCRIPTS\\HealthDebugController.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\HealthDebugController.cs",
+              "RelativeToolTip": "Assets\\SCRIPTS\\HealthDebugController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T14:06:20.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NPC_Cotroller.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\NPC_Cotroller.cs",
+              "RelativeDocumentMoniker": "Assets\\SCRIPTS\\NPC_Cotroller.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\NPC_Cotroller.cs",
+              "RelativeToolTip": "Assets\\SCRIPTS\\NPC_Cotroller.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAiwGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T18:09:45.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Button.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Buttons\\Button.cs",
+              "RelativeDocumentMoniker": "Assets\\Buttons\\Button.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Buttons\\Button.cs",
+              "RelativeToolTip": "Assets\\Buttons\\Button.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T03:35:08.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AdditionalLightsShadowCasterPass.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Library\\PackageCache\\com.unity.render-pipelines.universal@8a6413315f5b\\Runtime\\Passes\\AdditionalLightsShadowCasterPass.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.render-pipelines.universal@8a6413315f5b\\Runtime\\Passes\\AdditionalLightsShadowCasterPass.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Library\\PackageCache\\com.unity.render-pipelines.universal@8a6413315f5b\\Runtime\\Passes\\AdditionalLightsShadowCasterPass.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.render-pipelines.universal@8a6413315f5b\\Runtime\\Passes\\AdditionalLightsShadowCasterPass.cs",
+              "ViewState": "AgIAAJIBAAAAAAAAAAAhwKsBAABXAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T03:11:37.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GlobalReferences.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\GlobalReferences.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene1\\Scrips\\GlobalReferences.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\GlobalReferences.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene1\\Scrips\\GlobalReferences.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T18:19:32.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EnemyChaseState.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Enemy\\Animation\\FSMScripts\\EnemyChaseState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene1\\Enemy\\Animation\\FSMScripts\\EnemyChaseState.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Enemy\\Animation\\FSMScripts\\EnemyChaseState.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene1\\Enemy\\Animation\\FSMScripts\\EnemyChaseState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T23:21:28.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EnemyAttackState.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Enemy\\Animation\\FSMScripts\\EnemyAttackState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene1\\Enemy\\Animation\\FSMScripts\\EnemyAttackState.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Enemy\\Animation\\FSMScripts\\EnemyAttackState.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene1\\Enemy\\Animation\\FSMScripts\\EnemyAttackState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T23:21:16.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "GuardHand.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Enemy\\Scripts\\GuardHand.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene1\\Enemy\\Scripts\\GuardHand.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Enemy\\Scripts\\GuardHand.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene1\\Enemy\\Scripts\\GuardHand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T21:52:08.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Guard.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Enemy\\Scripts\\Guard.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene1\\Enemy\\Scripts\\Guard.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Enemy\\Scripts\\Guard.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene1\\Enemy\\Scripts\\Guard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T21:58:05.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SelfDestroy.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\SelfDestroy.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene1\\Scrips\\SelfDestroy.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\SelfDestroy.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene1\\Scrips\\SelfDestroy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T22:37:48.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Bullet.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\Bullet.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene1\\Scrips\\Bullet.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\Bullet.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene1\\Scrips\\Bullet.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAC0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T21:58:11.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Weapon.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\Weapon.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene1\\Scrips\\Weapon.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\Weapon.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene1\\Scrips\\Weapon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T21:28:04.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "WeaponManager.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\WeaponManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene1\\Scrips\\WeaponManager.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\WeaponManager.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene1\\Scrips\\WeaponManager.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAcwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T20:23:58.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SoundManager.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\SoundManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene1\\Scrips\\SoundManager.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\SoundManager.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene1\\Scrips\\SoundManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T14:12:26.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EnemyPatrolState.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Enemy\\Animation\\FSMScripts\\EnemyPatrolState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene1\\Enemy\\Animation\\FSMScripts\\EnemyPatrolState.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Enemy\\Animation\\FSMScripts\\EnemyPatrolState.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene1\\Enemy\\Animation\\FSMScripts\\EnemyPatrolState.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAcwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T23:21:47.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EnemyIdleState.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Enemy\\Animation\\FSMScripts\\EnemyIdleState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene1\\Enemy\\Animation\\FSMScripts\\EnemyIdleState.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Enemy\\Animation\\FSMScripts\\EnemyIdleState.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene1\\Enemy\\Animation\\FSMScripts\\EnemyIdleState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T17:05:12.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AmmoManager.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\AmmoManager.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\AmmoManager.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\AmmoManager.cs",
+              "RelativeToolTip": "..\\..\\..\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\AmmoManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T15:03:52.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DealDamage.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\DealDamage.cs",
+              "RelativeDocumentMoniker": "Assets\\SCRIPTS\\DealDamage.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\SCRIPTS\\DealDamage.cs",
+              "RelativeToolTip": "Assets\\SCRIPTS\\DealDamage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T18:25:53.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PlayerLayeredController.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\PC\\Scrips\\PlayerLayeredController.cs",
+              "RelativeDocumentMoniker": "Assets\\PC\\Scrips\\PlayerLayeredController.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\PC\\Scrips\\PlayerLayeredController.cs",
+              "RelativeToolTip": "Assets\\PC\\Scrips\\PlayerLayeredController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABABAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T20:19:21.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "HUDManager.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\HUDManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene1\\Scrips\\HUDManager.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\HUDManager.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene1\\Scrips\\HUDManager.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T21:56:39.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ClickToMove.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\ClickToMove.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\ClickToMove.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\ClickToMove.cs",
+              "RelativeToolTip": "..\\..\\..\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\ClickToMove.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T19:21:32.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene1\\Scrips\\PlayerMovement.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene1\\Scrips\\PlayerMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T19:19:23.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "InteractionManager.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\InteractionManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene1\\Scrips\\InteractionManager.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\InteractionManager.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene1\\Scrips\\InteractionManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T20:26:38.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Sounds.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Sounds.cs",
+              "RelativeDocumentMoniker": "Assets\\Sounds.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Sounds.cs",
+              "RelativeToolTip": "Assets\\Sounds.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T22:04:19.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "MouseMovement.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\MouseMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Scene1\\Scrips\\MouseMovement.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\Scenes\\Scene1\\Scrips\\MouseMovement.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Scene1\\Scrips\\MouseMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T18:26:10.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "PCController.cs",
+              "DocumentMoniker": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\PC\\Scrips\\PCController.cs",
+              "RelativeDocumentMoniker": "Assets\\PC\\Scrips\\PCController.cs",
+              "ToolTip": "Z:\\COMP307\\project\\NEW\\RECOVERY_PROJECT\\VERSION_IV\\Vengence\\Assets\\PC\\Scrips\\PCController.cs",
+              "RelativeToolTip": "Assets\\PC\\Scrips\\PCController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T15:07:10.959Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
